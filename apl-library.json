@@ -1,20 +1,20 @@
 {
-  "name": "large_image_source_test",
-  "package": "large-image-source-test",
-  "version": "1.0.0",
-  "title": "مكتبة large_image_source_test — مكتبة large_image_source_test للغة APL للغة APL",
-  "description": "مكتبة large_image_source_test للغة APL. كلمات عربية للغة APL تلف حزمة large_image_source_test.",
-  "entry": "large_image_source_test_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "large-image-source-test"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "large_image_source_test"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-large_image_source_test"
+ "name": "large_image_source_test",
+ "package": "large-image-source-test",
+ "version": "1.0.0",
+ "title": "مكتبة large_image_source_test للغة APL",
+ "description": "مكتبة large_image_source_test للغة APL. كلمات عربية للغة APL تلف حزمة large_image_source_test.",
+ "entry": "large_image_source_test_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "large-image-source-test"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "large_image_source_test"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-large_image_source_test"
 }
